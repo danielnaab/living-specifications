@@ -58,7 +58,7 @@ this repository at a release tag, in your `.patterns/living-specifications/`, th
 instructions (`AGENTS.md` or `CLAUDE.md`):
 
 ```
-nix run .#tuteur add https://github.com/danielnaab/living-specifications@v1.0.3
+nix run .#tuteur add https://github.com/danielnaab/living-specifications@v1.0.4
 ```
 
 It ships no `pattern.nix`: you get the methodology (README, CHANGELOG and `docs/`) to read, with no tools or
