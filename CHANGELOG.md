@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Changed
+
+- The nested knowledge-base-kit pattern is v3.0.3 (was v3.0.0), so a consumer's
+  `.patterns/living-specifications/.patterns/knowledge-base-kit` gets its fixes.
+- Development: tuteur v0.6.1 (was v0.3.0) in `flake.nix`, and `.patterns/README.md` describes tracking a branch.
+- `docs/` is unchanged.
+
+### Upgrading
+
+Nothing to do: `nix run .#tuteur upgrade living-specifications`.
+
 ## [1.0.3] - 2026-11-27
 
 ### Changed
